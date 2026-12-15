@@ -1,3 +1,0 @@
-Cart ID: 1
-Product: Laptop
-Quantity: 2
